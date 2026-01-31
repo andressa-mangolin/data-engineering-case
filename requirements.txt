@@ -1,0 +1,7 @@
+pyspark
+delta-spark
+boto3
+pandas
+python-dotenv
+openpyxl
+pyarrow
